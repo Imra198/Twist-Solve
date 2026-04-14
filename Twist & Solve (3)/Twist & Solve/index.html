@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Twist & Solve</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="icon" type="image/png" href="favicon.png">
+    </head>
+    <body>
+        <h1>Twist & Solve</h1>
+        <div id ="stats">
+            <span id="timer">Time: 00:00</span>
+            <span id="moves">Moves: 0</span>
+        </div>
+
+        <div id="controls">
+            <label><input type="radio" name="level" value="3" checked> Easy (3x3)</label>
+            <label><input type="radio" name="level" value="4"> Medium (4x4)</label>
+            <label><input type="radio" name="level" value="6"> Hard (6x6)</label>
+
+            <input type="file" id="imageInput" accept="image/*">
+            <button id="startBtn">START</button>
+            <button id="restartBtn">RESTART</button>
+        </div>
+
+        <script src="game.js"></script>
+    </body>
+</html>
